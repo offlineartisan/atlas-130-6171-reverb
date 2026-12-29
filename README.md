@@ -1,10 +1,16 @@
 # atlas-130-6171-reverb
 
-Pure Faust recreation of classic 1961 & 1971 Schroeder-era algorithmic reverb topologies
+**Parallel chambers** · Switch between two chamber algorithms.
+
+![Atlas 130 Parallel chambers CLAP editor with Topology, Decay, Diffuse and Blend controls](docs/screenshot.png)
+
+[More in Reverb and space](https://github.com/offlineartisan/gedk-atlas#reverb-and-space) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [unicornsasfuel/6171_reverb](https://github.com/unicornsasfuel/6171_reverb) (BSD-3-Clause) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Pure Faust recreation of classic 1961 & 1971 Schroeder-era algorithmic reverb topologies
 
 ## Download (Linux & macOS CLAP)
 
