@@ -1,6 +1,6 @@
 [package]
 name = "atlas-130-6171-reverb"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Pure Faust recreation of classic 1961 & 1971 Schroeder-era algorithmic reverb topologies"
